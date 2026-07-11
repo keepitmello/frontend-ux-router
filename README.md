@@ -53,3 +53,5 @@ Completion is reported against a three-step ladder, not a binary done/not-done:
 ## Notes
 
 This is used and updated frequently; expect the reference files to evolve as new failure patterns get folded in. No fabricated metrics or benchmark claims are attached to this skill — the case study is a real recorded incident, not a synthetic example.
+
+Maintainers: see MAINTENANCE.md for the failure→case-study→rule improvement loop and sync workflow.
